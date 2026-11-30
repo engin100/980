@@ -37,7 +37,17 @@ You will write a formal report that functions as a repository for all your techn
 
 - Fill in
 
-  - Sufficient technical detail
+  - Rocket selection considerations (High Flyer v.s. Vapor v.s. Green Egg)
+    - Additional rocket elements (modified fins/camera/payload bay) 
+  - Calculations for rocket height
+  - Simulations (if applicable)
+  - PCB design considerations
+    - PCB size
+    - Sensor Placement
+    - LED design (Which LEDs did you use? For what purpose?)
+    - Sensor considerations (Was a buzzer used? How was it used?...etc)
+    - Additional Sensor considerations
+  - 
 
 - References
 
