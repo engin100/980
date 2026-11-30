@@ -25,20 +25,10 @@ You will write a formal report that functions as a repository for all your techn
 - Body
   - Break the body of your report into logical sections and subsections. We will provide a template, but you will have to tailor it to your communicative needs.
   - Sufficient technical detail
-    - Include details about major decisions made during your design process
-    - Make sure to provide plenty of discussion and results around your focus area
-    - Include plenty of details regarding your data analysis: what data you used, what techniques and algorithms you used, the actual results, discussion, etc...
-  - Required technical content
-    - Rocket selection considerations (High Flyer vs. Vapor vs. Green Egg)
-      - Additional rocket elements (modified fins/camera/payload bay)
-    - Calculations for rocket height
-    - Simulations (if applicable)
-    - PCB design considerations
-      - PCB size
-      - Sensor placement
-      - LED design (Which LEDs did you use? For what purpose?)
-      - Sensor considerations (Was a buzzer used? How was it used?...etc)
-      - Additional sensor considerations
+    - Short intro paragraph for each section
+    - Lots of figures and tables. Lots!
+    - Short explaining of the visuals, short discussion on what teams learned as a result of visuals 
+    - Short summary
 - References
   - In text and Reference page
   - IEEE format
