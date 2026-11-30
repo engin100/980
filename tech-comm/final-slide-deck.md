@@ -46,6 +46,12 @@ Your slide deck will include the following elements:
 - References
   - On slide and Reference page
 
+Examples 
+
+<a href="https://s21.q4cdn.com/184289198/files/doc_events/SpaceX_IPO_Roadshow_Final.pdf">SpaceX IPO Roadshow Deck</a>
+
+<a href="https://rocketlabcorp.com/assets/Rocket-Lab-Investor-Presentation.pdf">Rocket Lab Investor Pitch Deck</a>
+
 ## Criteria for Success
 
 This team assignment is worth 15 technical communications points and 5 technical points.
