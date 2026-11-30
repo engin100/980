@@ -26,38 +26,25 @@ Whatever your proposal is, you will want to tell the story of your work this sem
 
 Your video will include the following elements:
 
-- Your proposed product, company, etc.
-
-  - Think of this as the introduction to your video
-
-- Sufficient technical detail
-
-  - Reference your final report frequently, e.g. “... more information about thrust profiles can be found in section II of our final report.”
-
-  - Discuss how your proposal will be technically feasible. One way to do this might be to break the proposal down into sub-parts and describe how each one could work from a technical perspective.
-
-  - The video is a great place to put technical visuals and animations that might not be possible in a report format. For example, a rotating view of a CAD model.
-
-  - Tech side fill more in
-
-- Discussion of what you will do with investor funding
-
-  - Think of this as the next steps of bringing your pitch to fruition. Will you need to develop a company? Conduct market research? Develop some sort of engineering infrastructure?
-
-- Discussion of possible societal, cultural, and/or environmental impacts
-
-  - This is where you make your proposal more persuasive by including things that are not strictly business-focused
-
-- Strong conclusion that offers key takeaways
-
-- Pictures and/or videos of your work
-
 - No longer than 5 minutes
-
+- Your proposed product, company, etc.
+  - Think of this as the introduction to your video
+- Sufficient technical detail
+  - Reference your final report frequently, e.g. “... more information about thrust profiles can be found in section II of our final report.”
+  - Discuss how your proposal will be technically feasible. One way to do this might be to break the proposal down into sub-parts and describe how each one could work from a technical perspective.
+  - The video is a great place to put technical visuals and animations that might not be possible in a report format. For example, a rotating view of a CAD model.
+  - **Present the key technical results that back up your proposal.** *One possible way to do this: if your proposal depended on keeping a payload within a safe temperature range, you could show your temperature-vs-time graph from launch with that range marked, alongside any related data (such as altitude at the same moments), and explain how the results support your idea.*
+  - Explain how your sensor board and its measurements serve as a proof of concept for your proposed product.
+  - Be honest about current technical limitations and what engineering work is still needed to go from your class prototype to the proposed product.
+  - **Remember the 5-minute limit: present only the key technical details that support your proposal, and point viewers to your final report for everything else.**
+- Discussion of what you will do with investor funding
+  - Think of this as the next steps of bringing your pitch to fruition. Will you need to develop a company? Conduct market research? Develop some sort of engineering infrastructure?
+- Discussion of possible societal, cultural, and/or environmental impacts
+  - This is where you make your proposal more persuasive by including things that are not strictly business-focused
+- Strong conclusion that offers key takeaways
+- Pictures and/or videos of your work
 - Serious in nature
-
   - While you can use humor as part of your video (in fact, humor is often a valuable rhetorical tool\!), your video should be professional
-
 - Include captions
 
 ## Rhetorical Details
@@ -69,11 +56,8 @@ Don’t assume your audience knows your reasoning. Remember that your goal is to
 This team assignment is worth 20 technical communications points and 5 technical points. Technical Communication elements of the video will be assessed on the following criteria:
 
 - Argument. Video makes a well-reasoned business proposal based on work you’ve done this semester. All claims are supported by evidence and clearly explained.
-
-- Organization. The video makes reasonable choices for how to organize information for an audience of investors. It follows a logical progression of sections and information within discreet video sections.
-
+- Organization. The video makes reasonable choices for how to organize information for an audience of investors. It follows a logical progression of sections and information within discrete video sections.
 - Preparation. Video shows sufficient work and preparation from team. Your video does not have to be well produced, but it should be clear that you have put time and effort into making it.
-
 - Formal Elements. All elements of the video are proofread and free of grammatical and/or formatting errors. Includes References and acknowledgements at end of video.
 
 |  |  |

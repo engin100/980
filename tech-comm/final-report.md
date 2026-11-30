@@ -22,49 +22,34 @@ End-of-semester work in most ENGR100 sections takes the form of a final presenta
 You will write a formal report that functions as a repository for all your technical work this semester. This should include information on labs, building, testing, launch, and data analysis, as well as your extra sensor (if applicable) and project focus.
 
 - Frontmatter - memo style frontmatter
-
 - Body
-
   - Break the body of your report into logical sections and subsections. We will provide a template, but you will have to tailor it to your communicative needs.
-
   - Sufficient technical detail
-
     - Include details about major decisions made during your design process
-
     - Make sure to provide plenty of discussion and results around your focus area
-
     - Include plenty of details regarding your data analysis: what data you used, what techniques and algorithms you used, the actual results, discussion, etc...
-
-- Fill in
-
-  - Rocket selection considerations (High Flyer v.s. Vapor v.s. Green Egg)
-    - Additional rocket elements (modified fins/camera/payload bay) 
-  - Calculations for rocket height
-  - Simulations (if applicable)
-  - PCB design considerations
-    - PCB size
-    - Sensor Placement
-    - LED design (Which LEDs did you use? For what purpose?)
-    - Sensor considerations (Was a buzzer used? How was it used?...etc)
-    - Additional Sensor considerations
-  - 
-
+  - Required technical content
+    - Rocket selection considerations (High Flyer vs. Vapor vs. Green Egg)
+      - Additional rocket elements (modified fins/camera/payload bay)
+    - Calculations for rocket height
+    - Simulations (if applicable)
+    - PCB design considerations
+      - PCB size
+      - Sensor placement
+      - LED design (Which LEDs did you use? For what purpose?)
+      - Sensor considerations (Was a buzzer used? How was it used?...etc)
+      - Additional sensor considerations
 - References
-
   - In text and Reference page
-
   - IEEE format
-
-- Appendicies
-
+- Appendices
   - Included as needed
 
 ## Criteria for Success
 
-This team assignment is worth 5 technical communications points and 40 technical points. Technical Communication elements of the video will be assessed on the following criteria:
+This team assignment is worth 5 technical communications points and 40 technical points. Technical Communication elements of the report will be assessed on the following criteria:
 
 - Organization. Report has appropriate sections and subsections, which are frontloaded and conclude with an explanation of why the contents matter. Paragraphs have clear topic sentences.
-
 - Formal Elements. All elements of the packet are proofread and free of grammatical and/or formatting errors. Report includes frontmatter (memo style) and backmatter (references, appendices if needed).
 
 |  |  |
