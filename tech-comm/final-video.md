@@ -34,7 +34,11 @@ Your video will include the following elements:
 
   - Reference your final report frequently, e.g. “... more information about thrust profiles can be found in section II of our final report.”
 
-  - Tech side fill in here
+  - Discuss how your proposal will be technically feasible. One way to do this might be to break the proposal down into sub-parts and describe how each one could work from a technical perspective.
+
+  - The video is a great place to put technical visuals and animations that might not be possible in a report format. For example, a rotating view of a CAD model.
+
+  - Tech side fill more in
 
 - Discussion of what you will do with investor funding
 

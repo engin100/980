@@ -29,6 +29,12 @@ You will write a formal report that functions as a repository for all your techn
 
   - Sufficient technical detail
 
+    - Include details about major decisions made during your design process
+
+    - Make sure to provide plenty of discussion and results around your focus area
+
+    - Include plenty of details regarding your data analysis: what data you used, what techniques and algorithms you used, the actual results, discussion, etc...
+
 - Fill in
 
   - Sufficient technical detail
