@@ -28,6 +28,7 @@ Use the \#betterposter framework to make a poster that translates the work youâ€
 - Strong information scent that balances informative function with lowering audience cognitive load. Your poster should be easy to follow without verbal guidance
 - Clean and well designed visuals
 - References on poster and on QR code linked Google Doc
+- Your poster should be 2ft x 3ft. It doesn't matter if it's landscape or portrait.Â 
 
 ## Criteria for Success
 
